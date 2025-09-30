@@ -1,0 +1,13 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "code": "P1",
+      "name": "Quần áo",
+      "category": "clothes",
+      "price": 80000,
+      "image": "a",
+      "status": "active"
+    }
+  ]
+}
